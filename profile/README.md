@@ -6,6 +6,7 @@
 
 | 项目 | 适用场景 | 从哪里开始 |
 | --- | --- | --- |
+| [灵妙 Agent Harness](https://github.com/Lingmiao-Agent-OS/agent-os-harness) | 在 Claude Code 或 Codex 中使用 AIB 插件推进研发任务、交接上下文并诊断运行环境。 | [安装 AIB 插件](https://github.com/Lingmiao-Agent-OS/agent-os-harness#快速开始) |
 | [灵妙客户端](https://github.com/Lingmiao-Agent-OS/agent-os-apps) | 在桌面连接本机或远程 CloudCLI 工作区，或从钉钉小程序打开企业配置的工作区。 | [运行说明与验收状态](https://github.com/Lingmiao-Agent-OS/agent-os-apps/blob/main/docs/v0.1-implementation.md) |
 | [CNB MCP Tunnel](https://github.com/Lingmiao-Agent-OS/cnb-mcp-tunnel) | 将 CNB 的仓库、合并请求和构建工具接入 ChatGPT 等 MCP 客户端，按账号隔离凭据。 | [容器部署与升级](https://github.com/Lingmiao-Agent-OS/cnb-mcp-tunnel/blob/main/docs/gateway-v2.md) |
 
