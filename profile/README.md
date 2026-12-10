@@ -11,4 +11,4 @@
 
 ## 开发与反馈
 
-Agent-OS 系列项目在 GitHub 开发。使用中遇到问题，可以在对应项目的 Issues 中附上版本、运行环境和复现步骤。组织成员登录后，可在[仓库目录](https://github.com/orgs/Lingmiao-Agent-OS/repositories)查看自己有权访问的项目。
+Agent-OS 系列项目在 GitHub 开发。使用中遇到问题，可以在对应项目的 Issues 中附上版本、运行环境和复现步骤。组织成员登录后，可在[仓库目录](https://github.com/orgs/Lingmiao-Agent-OS/repositories?type=all)查看自己有权访问的项目。
